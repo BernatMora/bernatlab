@@ -1,0 +1,3138 @@
+the|d|el, la, els
+be|v|ser, estar
+and|c|i
+of|p|de
+to|p|a, cap a
+in|p|a, dins de, en
+have|v|tenir, haver
+you|d|tu, vosaltres
+it|d|ell, això
+he|d|ell
+for|p|per a, per
+they|d|ells, elles
+not|r|no
+that|d|que, aquell, això
+we|d|nosaltres
+on|p|sobre, damunt de
+with|p|amb
+do|v|fer
+this|d|aquest, això
+as|c|com, mentre
+she|d|ella
+at|p|a, en
+but|c|però
+from|p|de, des de
+by|p|per, al costat de
+will|v|voler (futur)
+or|c|o
+say|v|dir
+go|v|anar
+so|r|així, tan, doncs
+all|d|tot, tots
+about|p|sobre, aproximadament
+if|c|si
+one|d|un, una
+would|v|condicional (-ria)
+know|v|saber, conèixer
+there|r|allà, hi
+which|d|quin, el qual
+can|v|poder
+get|v|aconseguir, obtenir, arribar
+think|v|pensar, creure
+like|p|com, semblant a
+more|r|més
+who|d|qui, que
+when|r|quan
+what|d|què, el que
+make|v|fer, fabricar
+time|n|temps, vegada
+see|v|veure
+up|r|amunt, a dalt
+people|n|gent, persones
+some|d|alguns, una mica de
+out|r|fora
+good|a|bo, bé
+other|a|altre
+year|n|any
+well|r|bé
+because|c|perquè
+very|r|molt
+just|r|només, just
+no|r|no, cap
+take|v|agafar, prendre, portar
+come|v|venir
+use|v|fer servir, usar
+work|v|treballar, funcionar
+then|r|llavors, després
+now|r|ara
+also|r|també
+than|c|que (comparatiu)
+into|p|dins de, cap a dins
+only|r|només
+want|v|voler
+look|v|mirar, semblar
+two|n|dos
+new|a|nou
+give|v|donar
+first|a|primer
+way|n|manera, camí
+thing|n|cosa
+find|v|trobar
+any|d|qualsevol, cap
+over|p|sobre, per damunt de
+right|a|correcte, dret
+after|p|després de
+day|n|dia
+where|r|on
+most|d|la majoria, el més
+need|v|necessitar
+much|r|molt
+how|r|com
+back|r|enrere, de tornada
+mean|v|voler dir, significar
+may|v|poder (possibilitat)
+such|d|tal, tan
+here|r|aquí
+really|r|realment, de veritat
+even|r|fins i tot
+company|n|empresa, companyia
+many|d|molts
+child|n|nen, infant
+tell|v|dir, explicar
+last|a|últim, passat
+three|n|tres
+call|v|trucar, anomenar
+down|r|avall, a baix
+before|p|abans de
+man|n|home
+through|p|a través de
+show|v|mostrar, ensenyar
+life|n|vida
+between|p|entre
+lot|n|molt, munt
+feel|v|sentir, sentir-se
+place|n|lloc
+change|v|canviar
+long|a|llarg
+too|r|massa, també
+still|r|encara
+write|v|escriure
+problem|n|problema
+talk|v|parlar, xerrar
+try|v|intentar, provar
+something|d|alguna cosa
+same|a|mateix
+great|a|gran, genial
+number|n|número, nombre
+leave|v|marxar, deixar
+little|a|petit, poc
+both|d|tots dos, ambdós
+meet|v|trobar-se, conèixer
+help|v|ajudar
+own|a|propi
+ask|v|preguntar, demanar
+part|n|part
+country|n|país
+put|v|posar
+point|n|punt
+start|v|començar
+school|n|escola
+each|d|cada
+become|v|esdevenir, tornar-se
+interest|n|interès
+old|a|vell, antic
+off|r|fora, apagat
+another|d|un altre
+different|a|diferent
+high|a|alt
+next|a|següent, pròxim
+include|v|incloure
+late|a|tard, tardà
+why|r|per què
+live|v|viure
+end|n|final
+world|n|món
+week|n|setmana
+must|v|haver de
+while|c|mentre
+never|r|mai
+study|v|estudiar
+kind|n|tipus, mena
+report|n|informe
+play|v|jugar, tocar (música)
+house|n|casa
+group|n|grup
+might|v|potser, podria
+yes|r|sí
+home|n|casa, llar
+course|n|curs
+let|v|deixar, permetre
+case|n|cas
+system|n|sistema
+again|r|una altra vegada, de nou
+woman|n|dona
+hear|v|sentir, escoltar
+family|n|família
+book|n|llibre
+seem|v|semblar
+around|p|al voltant de
+during|p|durant
+keep|v|mantenir, seguir, guardar
+big|a|gran
+follow|v|seguir
+every|d|cada
+question|n|pregunta
+under|p|sota
+important|a|important
+always|r|sempre
+friend|n|amic, amiga
+however|r|tanmateix, però
+set|v|posar, establir
+hand|n|mà
+provide|v|proporcionar, oferir
+small|a|petit
+turn|v|girar, tornar-se
+state|n|estat
+begin|v|començar
+run|v|córrer, dirigir
+since|p|des de
+early|a|d'hora, primerenc
+money|n|diners
+few|d|pocs
+bring|v|portar, dur
+market|n|mercat
+information|n|informació
+area|n|zona, àrea
+move|v|moure, traslladar-se
+business|n|negoci, empresa
+service|n|servei
+government|n|govern
+fact|n|fet
+issue|n|qüestió, problema
+thank|v|agrair, donar les gràcies
+large|a|gran
+result|n|resultat
+order|n|ordre, comanda
+read|v|llegir
+month|n|mes
+increase|v|augmentar
+name|n|nom
+love|v|estimar, encantar
+word|n|paraula
+without|p|sense
+open|v|obrir
+pay|v|pagar
+offer|v|oferir
+four|n|quatre
+build|v|construir
+hold|v|aguantar, sostenir
+happen|v|passar, succeir
+against|p|contra
+away|r|lluny, fora
+job|n|feina
+buy|v|comprar
+though|c|encara que
+today|r|avui
+example|n|exemple
+believe|v|creure
+plan|n|pla
+second|a|segon
+program|n|programa
+student|n|estudiant
+form|n|forma, formulari
+young|a|jove
+lead|v|dirigir, portar
+face|n|cara
+close|v|tancar
+room|n|habitació, espai
+hope|v|esperar (desitjar)
+cost|n|cost, preu
+head|n|cap
+understand|v|entendre
+hour|n|hora
+far|r|lluny
+spend|v|gastar, passar (temps)
+car|n|cotxe
+actually|r|de fet, en realitat
+level|n|nivell
+city|n|ciutat
+present|a|present, actual
+less|r|menys
+idea|n|idea
+reason|n|raó, motiu
+learn|v|aprendre
+until|p|fins a, fins que
+member|n|membre
+process|n|procés
+person|n|persona
+experience|n|experiència
+night|n|nit
+support|v|donar suport, recolzar
+sure|a|segur
+sort|n|tipus, mena
+quite|r|bastant
+bad|a|dolent
+once|r|una vegada
+enough|r|prou
+although|c|tot i que
+within|p|dins de
+age|n|edat
+term|n|terme, trimestre
+five|n|cinc
+whether|c|si (tant si... com)
+able|a|capaç
+share|v|compartir
+line|n|línia, fila
+product|n|producte
+speak|v|parlar
+side|n|costat
+train|n|tren
+soon|r|aviat
+low|a|baix
+price|n|preu
+public|a|públic
+million|n|milió
+often|r|sovint
+rate|n|taxa, ritme
+possible|a|possible
+least|r|el mínim, almenys
+parent|n|pare o mare
+consider|v|considerar
+effect|n|efecte
+rather|r|més aviat, bastant
+control|n|control
+view|n|vista, opinió
+story|n|història, conte
+local|a|local
+anything|d|qualsevol cosa, res
+together|r|junts
+value|n|valor
+hard|a|dur, difícil
+stand|v|estar dret, suportar
+visit|v|visitar
+watch|v|mirar, vigilar
+party|n|festa, partit
+continue|v|continuar
+bit|n|tros, mica
+ever|r|mai, alguna vegada
+eye|n|ull
+base|n|base
+concern|n|preocupació
+letter|n|carta, lletra
+lose|v|perdre
+yet|r|encara, tanmateix
+almost|r|gairebé
+development|n|desenvolupament
+already|r|ja
+test|n|prova, examen
+probably|r|probablement
+sale|n|venda
+suggest|v|suggerir
+nothing|d|res
+whole|a|sencer, tot
+care|n|cura, atenció
+deal|n|acord, tracte
+language|n|llengua, idioma
+send|v|enviar
+fall|v|caure
+expect|v|esperar (preveure)
+return|v|tornar
+water|n|aigua
+allow|v|permetre
+cause|v|causar
+power|n|poder, energia
+sit|v|seure
+walk|v|caminar
+mother|n|mare
+subject|n|tema, assignatura
+develop|v|desenvolupar
+stay|v|quedar-se
+record|v|enregistrar
+mind|n|ment
+remember|v|recordar
+past|n|passat
+office|n|oficina, despatx
+force|n|força
+grow|v|créixer, cultivar
+town|n|poble, ciutat petita
+light|n|llum
+stop|v|parar, aturar
+several|d|diversos
+period|n|període
+class|n|classe
+matter|n|assumpte, qüestió
+food|n|menjar
+social|a|social
+require|v|requerir
+political|a|polític
+win|v|guanyar
+decide|v|decidir
+staff|n|personal, plantilla
+figure|n|xifra, figura
+real|a|real
+future|n|futur
+policy|n|política (norma)
+answer|n|resposta
+laugh|v|riure
+among|p|entre (molts)
+remain|v|romandre, quedar
+ago|r|fa (temps)
+type|n|tipus
+shop|n|botiga
+security|n|seguretat
+receive|v|rebre
+minute|n|minut
+note|n|nota
+fund|n|fons (diners)
+top|n|part de dalt, cim
+game|n|joc, partit
+involve|v|implicar
+account|n|compte
+half|n|meitat
+history|n|història
+create|v|crear
+break|v|trencar
+moment|n|moment
+individual|a|individual
+across|p|a través de, a l'altra banda
+either|d|qualsevol dels dos, tampoc
+music|n|música
+further|r|més enllà, més
+yeah|i|sí
+reach|v|arribar a, assolir
+clear|a|clar
+rule|n|norma, regla
+computer|n|ordinador
+wait|v|esperar
+sound|n|so
+team|n|equip
+along|p|al llarg de
+research|n|recerca
+appear|v|aparèixer
+drive|v|conduir
+activity|n|activitat
+six|n|sis
+black|a|negre
+produce|v|produir
+free|a|lliure, gratuït
+general|a|general
+body|n|cos
+please|r|si us plau
+toward|p|cap a
+sense|n|sentit
+perhaps|r|potser
+everything|d|tot
+add|v|afegir
+law|n|llei
+sell|v|vendre
+easy|a|fàcil
+full|a|ple
+film|n|pel·lícula
+model|n|model
+war|n|guerra
+forward|r|endavant
+himself|d|ell mateix
+maybe|r|potser
+morning|n|matí
+design|n|disseny
+pass|v|passar, aprovar
+condition|n|condició
+near|p|a prop de
+door|n|porta
+human|a|humà
+above|p|a sobre de
+available|a|disponible
+position|n|posició
+agree|v|estar d'acord
+short|a|curt
+situation|n|situació
+paper|n|paper, article
+cover|v|cobrir
+major|a|important, principal
+customer|n|client
+father|n|pare
+choose|v|triar
+bear|v|suportar
+someone|d|algú
+describe|v|descriure
+main|a|principal
+date|n|data, cita
+event|n|esdeveniment
+nice|a|agradable, simpàtic
+special|a|especial
+certain|a|cert, segur
+phone|n|telèfon
+join|v|unir-se a
+else|r|més, altre
+girl|n|noia, nena
+sometimes|r|de vegades
+table|n|taula
+community|n|comunitat
+carry|v|portar, carregar
+decision|n|decisió
+president|n|president
+role|n|paper, funció
+particular|a|concret, particular
+cut|v|tallar
+difference|n|diferència
+die|v|morir
+eat|v|menjar
+enjoy|v|gaudir
+rise|v|pujar, augmentar
+especially|r|especialment
+detail|n|detall
+data|n|dades
+charge|v|cobrar, carregar
+practice|n|pràctica
+cell|n|cèl·lula, cel·la
+improve|v|millorar
+kid|n|nen, criatura
+action|n|acció
+strong|a|fort
+happy|a|feliç, content
+health|n|salut
+economic|a|econòmic
+difficult|a|difícil
+regard|v|considerar
+travel|v|viatjar
+approach|n|enfocament, manera d'abordar
+amount|n|quantitat
+investment|n|inversió
+draw|v|dibuixar
+white|a|blanc
+site|n|lloc, obra
+round|a|rodó
+behind|p|darrere de
+claim|v|afirmar, reclamar
+step|n|pas
+patient|n|pacient
+true|a|cert, veritable
+teacher|n|professor, mestre
+range|n|gamma, abast
+percent|n|per cent
+themselves|d|ells mateixos
+organization|n|organització
+vote|v|votar
+front|n|davant, part davantera
+measure|v|mesurar
+trade|n|comerç
+therefore|r|per tant
+finally|r|finalment
+raise|v|aixecar, augmentar, criar
+wear|v|portar posat, dur
+industry|n|indústria
+explain|v|explicar
+relationship|n|relació
+quality|n|qualitat
+wish|v|desitjar
+project|n|projecte
+land|n|terra, terreny
+sign|n|senyal, rètol
+boy|n|noi, nen
+news|n|notícies
+risk|n|risc
+total|a|total
+couple|n|parella, parell
+national|a|nacional
+list|n|llista
+opportunity|n|oportunitat
+act|v|actuar
+sport|n|esport
+road|n|carretera
+kill|v|matar
+serve|v|servir
+education|n|educació
+picture|n|imatge, foto
+likely|a|probable
+benefit|n|benefici
+standard|n|nivell, estàndard
+stage|n|etapa, escenari
+performance|n|rendiment, actuació
+rest|n|descans, resta
+certainly|r|certament, sens dubte
+culture|n|cultura
+hundred|n|cent
+focus|v|centrar-se
+arrive|v|arribar
+itself|d|ell mateix (cosa)
+employee|n|treballador, empleat
+upon|p|sobre
+voice|n|veu
+due|a|previst, degut
+technology|n|tecnologia
+field|n|camp
+air|n|aire
+material|n|material
+current|a|actual
+teach|v|ensenyar
+financial|a|financer
+century|n|segle
+society|n|societat
+analysis|n|anàlisi
+limit|n|límit
+evidence|n|proves, evidència
+reduce|v|reduir
+listen|v|escoltar
+usually|r|normalment
+lie|v|mentir, estar estirat
+foot|n|peu
+single|a|sol, solter
+common|a|comú
+space|n|espai
+former|a|antic, anterior
+animal|n|animal
+instead|r|en canvi, en lloc d'això
+similar|a|semblant
+thus|r|així, per tant
+address|n|adreça
+leader|n|líder
+complete|v|completar
+arm|n|braç
+function|n|funció
+factor|n|factor
+chance|n|possibilitat, oportunitat
+mention|v|esmentar
+contact|n|contacte
+exist|v|existir
+response|n|resposta
+demand|n|demanda, exigència
+accept|v|acceptar
+save|v|estalviar, salvar, desar
+opinion|n|opinió
+pick|v|triar, collir
+ten|n|deu
+wrong|a|equivocat, incorrecte
+apply|v|aplicar, sol·licitar
+compare|v|comparar
+suppose|v|suposar
+choice|n|elecció, opció
+structure|n|estructura
+fight|v|lluitar, barallar-se
+relate|v|relacionar
+feature|n|característica
+firm|n|empresa
+ground|n|terra, sòl
+effort|n|esforç
+source|n|font, origen
+pretty|r|bastant
+check|v|comprovar, revisar
+campaign|n|campanya
+street|n|carrer
+foreign|a|estranger
+attention|n|atenció
+personal|a|personal
+park|n|parc
+particularly|r|especialment
+knowledge|n|coneixement
+contain|v|contenir
+official|a|oficial
+court|n|tribunal
+bank|n|banc
+wife|n|esposa, dona
+article|n|article
+management|n|gestió, direcció
+manager|n|gerent, cap
+section|n|secció
+guy|n|paio, noi
+finish|v|acabar
+fine|a|bé, fi
+store|n|botiga
+attack|n|atac
+stock|n|estoc, accions
+discuss|v|discutir, parlar de
+prepare|v|preparar
+fire|n|foc, incendi
+piece|n|tros, peça
+heart|n|cor
+forget|v|oblidar
+police|n|policia
+recent|a|recent
+represent|v|representar
+growth|n|creixement
+page|n|pàgina
+holiday|n|vacances, festa
+affect|v|afectar
+establish|v|establir
+wonder|v|preguntar-se
+poor|a|pobre
+manage|v|aconseguir, gestionar
+addition|n|addició, afegit
+bed|n|llit
+simply|r|simplement
+recently|r|recentment
+yesterday|r|ahir
+sorry|a|ho sento, penedit
+surprise|n|sorpresa
+thousand|n|mil
+art|n|art
+method|n|mètode
+fast|a|ràpid
+purchase|n|compra
+stuff|n|coses
+international|a|internacional
+drink|v|beure
+eight|n|vuit
+myself|d|jo mateix
+worry|v|preocupar-se
+whatever|d|qualsevol cosa que
+private|a|privat
+determine|v|determinar
+summer|n|estiu
+evening|n|vespre
+influence|n|influència
+exactly|r|exactament
+average|a|mitjà, normal
+everyone|d|tothom
+drop|v|deixar caure, baixar
+miss|v|trobar a faltar, perdre (tren)
+significant|a|important, significatiu
+production|n|producció
+inside|p|dins de
+tomorrow|r|demà
+seven|n|set
+authority|n|autoritat
+region|n|regió
+attempt|n|intent
+shall|v|haver de (futur formal)
+contract|n|contracte
+smile|v|somriure
+skill|n|habilitat
+medium|a|mitjà
+necessary|a|necessari
+economy|n|economia
+various|a|diversos
+notice|v|adonar-se, notar
+key|n|clau
+nature|n|natura, naturalesa
+population|n|població
+nation|n|nació
+hit|v|colpejar, picar
+occur|v|ocórrer, passar
+plant|n|planta
+election|n|eleccions
+catch|v|agafar, atrapar
+director|n|director
+review|n|revisió, crítica
+military|a|militar
+statement|n|declaració
+worker|n|treballador
+respect|n|respecte
+paint|v|pintar
+player|n|jugador
+capital|n|capital
+press|v|prémer, pressionar
+movie|n|pel·lícula
+tax|n|impost
+environment|n|medi ambient, entorn
+son|n|fill
+hotel|n|hotel
+size|n|mida
+item|n|article, element
+image|n|imatge
+drug|n|medicament, droga
+simple|a|senzill
+indeed|r|efectivament, de fet
+series|n|sèrie
+window|n|finestra
+final|a|final
+purpose|n|propòsit, finalitat
+treatment|n|tractament
+club|n|club
+file|n|fitxer, arxiu
+department|n|departament
+bus|n|autobús
+wall|n|paret
+direct|a|directe
+character|n|personatge, caràcter
+race|n|cursa, raça
+gain|v|guanyar, obtenir
+fit|v|cabre, encaixar
+enter|v|entrar
+agreement|n|acord
+fail|v|fallar, suspendre
+season|n|estació, temporada
+college|n|universitat
+seek|v|buscar
+achieve|v|aconseguir
+beautiful|a|bonic, preciós
+station|n|estació
+alone|a|sol
+below|p|sota de
+clothes|n|roba
+attend|v|assistir
+argue|v|discutir, argumentar
+success|n|èxit
+lack|n|manca, falta
+comment|n|comentari
+publish|v|publicar
+option|n|opció
+herself|d|ella mateixa
+pull|v|estirar
+church|n|església
+advantage|n|avantatge
+identify|v|identificar
+link|n|enllaç
+indicate|v|indicar
+aim|n|objectiu
+income|n|ingressos
+specific|a|específic
+floor|n|terra, pis
+discussion|n|debat, discussió
+associate|v|associar
+tree|n|arbre
+unit|n|unitat
+loss|n|pèrdua
+mark|n|marca, nota
+challenge|n|repte
+depend|v|dependre
+wide|a|ample
+anyway|r|de totes maneres
+mile|n|milla
+solution|n|solució
+board|n|tauler, consell
+clearly|r|clarament
+anyone|d|qualsevol, algú
+machine|n|màquina
+marry|v|casar-se
+relation|n|relació
+theory|n|teoria
+despite|p|malgrat
+introduce|v|presentar, introduir
+prove|v|demostrar
+ability|n|capacitat
+popular|a|popular
+modern|a|modern
+doctor|n|metge
+release|v|alliberar, publicar
+score|n|puntuació
+access|n|accés
+conference|n|congrés, conferència
+television|n|televisió
+ready|a|preparat, llest
+strike|n|vaga, cop
+target|n|objectiu
+card|n|targeta
+potential|a|potencial
+pattern|n|patró
+clock|n|rellotge
+village|n|poble
+nearly|r|gairebé
+movement|n|moviment
+propose|v|proposar
+guess|v|endevinar, suposar
+fear|n|por
+operation|n|operació
+trip|n|viatge, excursió
+hair|n|cabell
+supply|n|subministrament
+aspect|n|aspecte
+quickly|r|ràpidament
+application|n|sol·licitud, aplicació
+sleep|v|dormir
+network|n|xarxa
+strategy|n|estratègia
+interview|n|entrevista
+hospital|n|hospital
+red|a|vermell
+client|n|client
+husband|n|marit
+degree|n|grau, títol universitari
+star|n|estrella
+generally|r|generalment
+restaurant|n|restaurant
+yourself|d|tu mateix
+author|n|autor
+pressure|n|pressió
+task|n|tasca
+express|v|expressar
+competition|n|competició, competència
+serious|a|seriós, greu
+reference|n|referència
+treat|v|tractar
+conclusion|n|conclusió
+brother|n|germà
+natural|a|natural
+everybody|d|tothom
+touch|v|tocar
+beyond|p|més enllà de
+define|v|definir
+basis|n|base
+trouble|n|problemes, molèsties
+deep|a|profund
+dark|a|fosc
+energy|n|energia
+fish|n|peix
+sing|v|cantar
+sample|n|mostra
+refer|v|referir-se
+adult|n|adult
+positive|a|positiu
+except|p|excepte
+promise|v|prometre
+disease|n|malaltia
+dress|n|vestit
+throw|v|llançar, tirar
+worth|a|que val, que valgui la pena
+clean|a|net
+fill|v|omplir
+somebody|d|algú
+property|n|propietat
+operate|v|funcionar, operar
+profit|n|benefici, guany
+goal|n|objectiu, gol
+bar|n|bar, barra
+advance|n|avenç
+quarter|n|quart, trimestre
+central|a|central
+cold|a|fred
+object|n|objecte
+style|n|estil
+obviously|r|òbviament
+push|v|empènyer
+tend|v|tendir
+assume|v|suposar
+normal|a|normal
+suffer|v|patir
+exchange|n|intercanvi
+middle|n|mig, centre
+blue|a|blau
+obtain|v|obtenir
+match|n|partit
+officer|n|agent, oficial
+impact|n|impacte
+avoid|v|evitar
+reflect|v|reflectir
+useful|a|útil
+twenty|n|vint
+fun|n|diversió
+huge|a|enorme
+instance|n|cas, exemple
+seat|n|seient
+document|n|document
+oil|n|oli, petroli
+message|n|missatge
+net|n|xarxa
+argument|n|discussió, argument
+successful|a|d'èxit, reeixit
+box|n|caixa
+resource|n|recurs
+pound|n|lliura
+facility|n|instal·lació
+throughout|p|durant tot, per tot
+bill|n|factura
+debate|n|debat
+speech|n|discurs, parla
+separate|a|separat
+baby|n|nadó
+male|a|masculí, mascle
+candidate|n|candidat
+prefer|v|preferir
+earn|v|guanyar (diners)
+maintain|v|mantenir
+hot|a|calent
+career|n|carrera professional
+billion|n|mil milions
+doubt|n|dubte
+exercise|n|exercici
+previous|a|anterior
+daily|a|diari
+search|v|buscar
+suddenly|r|de sobte
+fly|v|volar
+basic|a|bàsic
+ring|n|anell, trucada
+dog|n|gos
+asset|n|actiu, avantatge
+science|n|ciència
+perform|v|actuar, dur a terme
+balance|n|equilibri, saldo
+song|n|cançó
+weekend|n|cap de setmana
+dead|a|mort
+encourage|v|animar, encoratjar
+protect|v|protegir
+damage|n|dany, danys
+nine|n|nou
+distribution|n|distribució
+imagine|v|imaginar
+afternoon|n|tarda
+estimate|v|estimar, calcular
+photo|n|foto
+context|n|context
+credit|n|crèdit
+newspaper|n|diari
+daughter|n|filla
+version|n|versió
+variety|n|varietat
+extend|v|allargar, ampliar
+proposal|n|proposta
+professional|a|professional
+sister|n|germana
+dollar|n|dòlar
+memory|n|memòria, record
+mine|d|meu
+ahead|r|endavant, per davant
+nor|c|ni
+request|n|petició
+post|v|publicar, enviar per correu
+original|a|original
+female|a|femení, femella
+green|a|verd
+dance|v|ballar
+dream|n|somni
+observe|v|observar
+inform|v|informar
+communication|n|comunicació
+discover|v|descobrir
+garden|n|jardí, hort
+track|n|pista, via
+screen|n|pantalla
+agency|n|agència
+possibility|n|possibilitat
+examine|v|examinar
+legal|a|legal
+university|n|universitat
+recommend|v|recomanar
+text|n|text
+direction|n|direcció
+responsibility|n|responsabilitat
+conversation|n|conversa
+magazine|n|revista
+easily|r|fàcilment
+rock|n|roca
+independent|a|independent
+additional|a|addicional
+agent|n|agent
+complex|a|complex
+appropriate|a|adequat, apropiat
+invite|v|convidar
+traditional|a|tradicional
+cross|v|creuar
+sea|n|mar
+reply|v|respondre
+famous|a|famós
+software|n|programari
+weight|n|pes
+shape|n|forma
+completely|r|completament
+trial|n|judici, prova
+shoot|v|disparar
+weather|n|temps (meteorològic)
+administration|n|administració
+fix|v|arreglar
+judge|n|jutge
+absolutely|r|absolutament
+user|n|usuari
+element|n|element
+welcome|v|donar la benvinguda
+announce|v|anunciar
+glass|n|vidre, got
+stick|v|enganxar
+requirement|n|requisit
+difficulty|n|dificultat
+laughter|n|riallada, riure
+effective|a|eficaç
+survey|n|enquesta
+invest|v|invertir
+majority|n|majoria
+primary|a|principal, primari
+generation|n|generació
+federal|a|federal
+wind|n|vent
+replace|v|substituir
+writer|n|escriptor
+stress|n|estrès, èmfasi
+committee|n|comitè
+principle|n|principi
+content|n|contingut
+unless|c|tret que
+immediately|r|immediatament
+sincerely|r|sincerament
+percentage|n|percentatge
+equipment|n|equip, material
+telephone|n|telèfon
+title|n|títol
+budget|n|pressupost
+transfer|v|transferir, traspassar
+blood|n|sang
+scene|n|escena
+conduct|v|dur a terme, dirigir
+chair|n|cadira
+sector|n|sector
+expensive|a|car
+executive|n|directiu, executiu
+beat|v|guanyar, batre
+wonderful|a|meravellós
+warm|a|càlid, calent
+copy|n|còpia
+none|d|cap, ningú
+negative|a|negatiu
+annual|a|anual
+prevent|v|evitar, impedir
+rich|a|ric
+block|n|bloc
+payment|n|pagament
+collection|n|col·lecció
+advice|n|consell
+politics|n|política
+remove|v|treure, eliminar
+ensure|v|assegurar
+medical|a|mèdic
+hang|v|penjar
+relative|n|parent, familiar
+directly|r|directament
+count|v|comptar
+transport|n|transport
+safe|a|segur
+email|n|correu electrònic
+mix|v|barrejar
+display|n|exposició, pantalla
+ride|v|muntar, anar amb (bici, cavall)
+flow|n|flux
+highly|r|molt, altament
+flat|a|pla
+leg|n|cama
+procedure|n|procediment
+contrast|n|contrast
+straight|a|recte
+correct|a|correcte
+connection|n|connexió
+institution|n|institució
+admit|v|admetre, reconèixer
+consumer|n|consumidor
+video|n|vídeo
+reveal|v|revelar
+radio|n|ràdio
+otherwise|r|si no, altrament
+nobody|d|ningú
+aware|a|conscient
+appeal|n|crida, atractiu
+alternative|n|alternativa
+status|n|estat, condició
+award|n|premi
+surface|n|superfície
+heavy|a|pesat
+handle|v|gestionar, manejar
+cry|v|plorar, cridar
+introduction|n|introducció
+deliver|v|lliurar, repartir
+tour|n|gira, visita
+pair|n|parell
+collect|v|recollir
+extra|a|addicional
+intend|v|tenir la intenció de
+reader|n|lector
+cheap|a|barat
+decade|n|dècada
+sentence|n|frase, condemna
+farm|n|granja
+overall|a|global, general
+moreover|r|a més
+expression|n|expressió
+concert|n|concert
+dinner|n|sopar
+print|v|imprimir
+responsible|a|responsable
+decline|v|disminuir, rebutjar
+grant|n|beca, subvenció
+physical|a|físic
+trust|n|confiança
+ship|n|vaixell
+speed|n|velocitat
+south|n|sud
+truth|n|veritat
+select|v|seleccionar
+category|n|categoria
+fair|a|just
+attitude|n|actitud
+peace|n|pau
+band|n|grup (de música)
+lay|v|posar, estendre
+importance|n|importància
+perfect|a|perfecte
+launch|v|llançar
+wave|n|ona
+presence|n|presència
+crime|n|delicte, crim
+horse|n|cavall
+advertise|v|anunciar
+progress|n|progrés
+global|a|mundial, global
+chief|a|principal
+slightly|r|lleugerament
+scale|n|escala
+double|a|doble
+nuclear|a|nuclear
+warn|v|advertir, avisar
+extent|n|grau, mesura
+library|n|biblioteca
+respond|v|respondre
+edge|n|vora, caire
+partner|n|parella, soci
+experiment|n|experiment
+pain|n|dolor
+satisfy|v|satisfer
+taxi|n|taxi
+slow|a|lent
+suit|n|vestit (americana)
+spot|n|lloc, taca
+regular|a|regular, habitual
+excite|v|emocionar, excitar
+concept|n|concepte
+guide|n|guia
+initial|a|inicial
+speaker|n|parlant, altaveu
+dry|a|sec
+secretary|n|secretari
+shake|v|sacsejar, tremolar
+photograph|n|fotografia
+scheme|n|pla, esquema
+technique|n|tècnica
+tonight|r|aquesta nit
+apart|r|a part, separat
+rain|n|pluja
+suggestion|n|suggeriment
+cool|a|fresc, guai
+distance|n|distància
+defense|n|defensa
+north|n|nord
+conflict|n|conflicte
+lift|v|aixecar
+river|n|riu
+excellent|a|excel·lent
+expert|n|expert
+favor|n|favor
+funny|a|divertit
+eventually|r|finalment, al final
+heat|n|calor
+mistake|n|error, errada
+dear|a|estimat, car
+improvement|n|millora
+chapter|n|capítol
+emerge|v|sorgir
+football|n|futbol
+demonstrate|v|demostrar
+artist|n|artista
+reform|n|reforma
+adopt|v|adoptar
+corner|n|cantonada, racó
+audience|n|públic
+decrease|v|disminuir
+struggle|v|lluitar, costar
+roll|v|rodar
+island|n|illa
+feed|v|alimentar
+camp|n|campament
+surround|v|envoltar
+investor|n|inversor
+fully|r|completament
+fee|n|tarifa, quota
+crowd|n|multitud
+senior|a|superior, gran
+arrange|v|organitzar
+expense|n|despesa
+cook|v|cuinar
+combine|v|combinar
+cultural|a|cultural
+map|n|mapa
+meal|n|àpat
+weapon|n|arma
+contribution|n|contribució
+shift|n|torn, canvi
+ball|n|pilota
+cash|n|efectiu, diners
+entire|a|sencer
+reality|n|realitat
+lesson|n|lliçó
+solve|v|resoldre
+kitchen|n|cuina
+failure|n|fracàs, fallada
+circumstance|n|circumstància
+confirm|v|confirmar
+mouth|n|boca
+busy|a|ocupat
+contribute|v|contribuir
+tool|n|eina
+objective|n|objectiu
+gas|n|gas, benzina
+lady|n|senyora
+quick|a|ràpid
+currently|r|actualment
+spread|v|estendre, escampar
+driver|n|conductor
+glad|a|content
+beach|n|platja
+commercial|a|comercial
+basically|r|bàsicament
+pop|v|petar, sortir un moment
+variable|n|variable
+brain|n|cervell
+cancer|n|càncer
+reaction|n|reacció
+proceed|v|procedir, continuar
+neither|d|cap dels dos, tampoc
+crisis|n|crisi
+hide|v|amagar
+refuse|v|negar-se
+consequence|n|conseqüència
+volume|n|volum
+bag|n|bossa
+trend|n|tendència
+traffic|n|trànsit
+mass|n|massa
+left|a|esquerre
+owner|n|propietari
+length|n|longitud, durada
+vary|v|variar
+revenue|n|ingressos
+duty|n|deure, obligació
+repeat|v|repetir
+mountain|n|muntanya
+unfortunately|r|malauradament
+survive|v|sobreviure
+bedroom|n|dormitori
+schedule|n|horari, calendari
+marriage|n|matrimoni
+employ|v|contractar, emprar
+smoke|n|fum
+essential|a|essencial
+ticket|n|bitllet, entrada
+critical|a|crític
+fan|n|aficionat, ventilador
+flight|n|vol
+relatively|r|relativament
+equal|a|igual
+egg|n|ou
+bottom|n|part de baix, fons
+somewhere|r|en algun lloc
+plus|p|més
+novel|n|novel·la
+coach|n|entrenador, autocar
+pleasure|n|plaer
+promote|v|promoure
+background|n|fons, formació
+union|n|sindicat, unió
+provision|n|subministrament, disposició
+appreciate|v|agrair, valorar
+plane|n|avió
+topic|n|tema
+code|n|codi
+secret|n|secret
+enable|v|permetre, fer possible
+package|n|paquet
+manufacture|v|fabricar
+shareholder|n|accionista
+investigation|n|investigació
+attract|v|atreure
+bird|n|ocell
+path|n|camí
+swim|v|nedar
+afraid|a|espantat, que té por
+bond|n|vincle, bo
+environmental|a|ambiental
+cinema|n|cinema
+finger|n|dit
+flower|n|flor
+colleague|n|company de feina
+insurance|n|assegurança
+consideration|n|consideració
+settle|v|instal·lar-se, resoldre
+powerful|a|potent, poderós
+quiet|a|tranquil, silenciós
+burn|v|cremar
+engineer|n|enginyer
+component|n|component
+waste|v|malgastar
+aid|n|ajuda
+earth|n|terra
+extremely|r|extremadament
+desire|n|desig
+tire|v|cansar
+apparently|r|pel que sembla
+breath|n|alè, respiració
+strength|n|força
+delay|n|retard
+thirty|n|trenta
+connect|v|connectar
+nurse|n|infermer
+brief|a|breu
+sum|n|suma, quantitat
+soldier|n|soldat
+hardly|r|gairebé no
+lunch|n|dinar
+strange|a|estrany
+religious|a|religiós
+battle|n|batalla
+whereas|c|mentre que
+construction|n|construcció
+engage|v|implicar-se, comprometre
+district|n|districte, barri
+hate|v|odiar
+boat|n|barca, vaixell
+stone|n|pedra
+gather|v|reunir, recollir
+advertisement|n|anunci
+tourist|n|turista
+divide|v|dividir
+expand|v|ampliar, expandir
+delivery|n|lliurament, repartiment
+historical|a|històric
+tradition|n|tradició
+museum|n|museu
+mostly|r|majoritàriament
+host|n|amfitrió
+shoulder|n|espatlla
+broad|a|ample
+council|n|ajuntament, consell
+commit|v|cometre, comprometre's
+spring|n|primavera, molla
+troop|n|tropa
+jump|v|saltar
+healthy|a|sa
+fresh|a|fresc
+conclude|v|concloure
+furthermore|r|a més
+finance|n|finances
+threat|n|amenaça
+studio|n|estudi (taller)
+safety|n|seguretat
+bomb|n|bomba
+active|a|actiu
+winter|n|hivern
+export|n|exportació
+acquire|v|adquirir
+blow|v|bufar
+sun|n|sol
+obvious|a|evident
+coffee|n|cafè
+visitor|n|visitant
+generate|v|generar
+tape|n|cinta
+cycle|n|cicle
+assess|v|avaluar
+editor|n|editor, redactor
+spirit|n|esperit
+birthday|n|aniversari
+scientist|n|científic
+tear|v|estripar
+monitor|v|controlar, supervisar
+location|n|ubicació
+actual|a|real (no «actual»!)
+actor|n|actor
+twice|r|dues vegades
+corporate|a|corporatiu, d'empresa
+minister|n|ministre
+murder|n|assassinat
+comfortable|a|còmode
+hurt|v|fer mal
+pool|n|piscina
+assessment|n|avaluació
+wash|v|rentar
+register|v|registrar, inscriure's
+regulation|n|normativa
+temperature|n|temperatura
+violence|n|violència
+transaction|n|transacció
+route|n|ruta
+impossible|a|impossible
+recall|v|recordar
+army|n|exèrcit
+sight|n|vista
+error|n|error
+accident|n|accident
+usual|a|habitual
+tough|a|dur, difícil
+opposite|a|contrari, oposat
+wine|n|vi
+relax|v|relaxar-se
+noise|n|soroll
+carefully|r|amb compte
+characteristic|n|característica
+possibly|r|possiblement
+camera|n|càmera
+shock|n|xoc, ensurt
+convince|v|convèncer
+arrangement|n|acord, preparatiu
+oppose|v|oposar-se
+climb|v|escalar, pujar
+slowly|r|a poc a poc
+relevant|a|rellevant
+consist|v|consistir
+principal|a|principal
+lawyer|n|advocat
+manner|n|manera
+gun|n|pistola, arma
+onto|p|sobre, a dalt de
+locate|v|localitzar, situar
+domestic|a|domèstic, nacional
+pack|v|fer la maleta, empaquetar
+protein|n|proteïna
+kiss|n|petó
+branch|n|branca, sucursal
+voter|n|votant
+vehicle|n|vehicle
+civil|a|civil
+literature|n|literatura
+mainly|r|principalment
+theater|n|teatre
+stare|v|mirar fixament
+totally|r|totalment
+freedom|n|llibertat
+quote|v|citar
+industrial|a|industrial
+significantly|r|significativament
+guest|n|convidat
+commitment|n|compromís
+capacity|n|capacitat
+description|n|descripció
+skin|n|pell
+taste|n|gust
+fifty|n|cinquanta
+perspective|n|perspectiva
+belong|v|pertànyer
+normally|r|normalment
+participant|n|participant
+comparison|n|comparació
+belief|n|creença
+dangerous|a|perillós
+representative|n|representant
+signal|n|senyal
+fashion|n|moda
+technical|a|tècnic
+interaction|n|interacció
+deny|v|negar
+friendly|a|simpàtic, amable
+previously|r|anteriorment
+participate|v|participar
+danger|n|perill
+gold|n|or
+occasion|n|ocasió
+square|n|plaça, quadrat
+leadership|n|lideratge
+gift|n|regal, do
+mobile|a|mòbil
+shoe|n|sabata
+border|n|frontera
+label|n|etiqueta
+load|n|càrrega
+prison|n|presó
+wood|n|fusta, bosc
+suitable|a|adequat
+internal|a|intern
+west|n|oest
+affair|n|afer, assumpte
+cup|n|tassa, copa
+outcome|n|resultat
+discount|n|descompte
+ignore|v|ignorar
+suspect|v|sospitar
+citizen|n|ciutadà
+definition|n|definició
+arrest|v|detenir
+largely|r|en gran part
+desk|n|escriptori
+destroy|v|destruir
+hall|n|sala, rebedor
+investigate|v|investigar
+familiar|a|conegut, familiar
+loan|n|préstec
+remind|v|recordar (a algú)
+explore|v|explorar
+tea|n|te
+index|n|índex
+recommendation|n|recomanació
+complain|v|queixar-se
+hi|i|hola
+poll|n|enquesta
+escape|v|escapar-se
+switch|v|canviar, encendre/apagar
+fairly|r|bastant
+lovely|a|preciós, encantador
+permit|v|permetre
+dad|n|papa
+import|n|importació
+association|n|associació
+bright|a|brillant, lluminós
+predict|v|predir
+division|n|divisió
+debt|n|deute
+shout|v|cridar
+device|n|aparell, dispositiu
+wake|v|despertar-se
+proper|a|adequat, de debò
+airport|n|aeroport
+definitely|r|sens dubte
+necessarily|r|necessàriament
+victim|n|víctima
+commission|n|comissió
+amaze|v|sorprendre, meravellar
+employment|n|ocupació, feina
+combination|n|combinació
+conservative|a|conservador
+guarantee|v|garantir
+rank|n|rang, categoria
+protection|n|protecció
+mouse|n|ratolí
+nevertheless|r|no obstant això
+abuse|n|abús
+researcher|n|investigador
+yield|v|produir, rendir
+root|n|arrel
+secure|a|segur
+elect|v|elegir
+chain|n|cadena
+forest|n|bosc
+arise|v|sorgir
+confidence|n|confiança
+frame|n|marc
+shot|n|tret, foto
+identity|n|identitat
+afford|v|poder-se permetre
+birth|n|naixement
+tie|v|lligar
+brand|n|marca
+instrument|n|instrument
+hole|n|forat
+grade|n|nota, grau
+threaten|v|amenaçar
+hire|v|contractar, llogar
+moral|a|moral
+phase|n|fase
+latter|a|el segon, aquest últim
+typical|a|típic
+approve|v|aprovar
+strongly|r|fortament
+factory|n|fàbrica
+channel|n|canal
+judgment|n|judici, criteri
+proportion|n|proporció
+concentration|n|concentració
+resident|n|resident, veí
+empty|a|buit
+opposition|n|oposició
+selection|n|selecció
+entirely|r|completament
+session|n|sessió
+sexual|a|sexual
+ice|n|gel
+master|n|mestre, amo
+narrow|a|estret
+graduate|v|graduar-se
+increasingly|r|cada cop més
+insist|v|insistir
+license|n|llicència, carnet
+bridge|n|pont
+concentrate|v|concentrar-se
+plenty|d|molt, de sobres
+entry|n|entrada
+reduction|n|reducció
+farmer|n|pagès, agricultor
+respectively|r|respectivament
+notion|n|noció
+rent|n|lloguer
+odd|a|estrany, senar
+appearance|n|aparença
+musical|a|musical
+bore|v|avorrir
+faithfully|r|fidelment
+reasonable|a|raonable
+rely|v|dependre de, confiar en
+presidential|a|presidencial
+sequence|n|seqüència
+soft|a|tou, suau
+stretch|v|estirar
+considerable|a|considerable
+fuel|n|combustible
+atmosphere|n|atmosfera, ambient
+bottle|n|ampolla
+unique|a|únic
+practical|a|pràctic
+presentation|n|presentació
+theme|n|tema
+hell|n|infern
+lock|v|tancar amb clau
+prior|a|previ
+secondly|r|en segon lloc
+peak|n|cim, punt màxim
+mechanism|n|mecanisme
+explanation|n|explicació
+mail|n|correu
+nowadays|r|avui dia
+native|a|nadiu
+succeed|v|tenir èxit, aconseguir
+cast|v|llançar
+wild|a|salvatge
+ear|n|orella
+intelligence|n|intel·ligència
+sheet|n|full, llençol
+journey|n|viatge, trajecte
+tiny|a|minúscul
+terrible|a|terrible
+online|a|en línia
+multiple|a|múltiple
+declare|v|declarar
+engine|n|motor
+chairman|n|president (d'empresa)
+besides|r|a més
+mental|a|mental
+specifically|r|específicament
+relief|n|alleujament
+professor|n|catedràtic, professor
+yard|n|pati, iarda
+celebrate|v|celebrar
+personality|n|personalitat
+construct|v|construir
+joint|a|conjunt
+row|n|fila
+via|p|via, a través de
+capture|v|capturar
+justice|n|justícia
+constant|a|constant
+youth|n|joventut
+coast|n|costa
+expectation|n|expectativa
+witness|n|testimoni
+blame|v|culpar
+tone|n|to
+seriously|r|seriosament
+honor|n|honor
+portfolio|n|cartera, carpeta
+ourselves|d|nosaltres mateixos
+electronic|a|electrònic
+dealer|n|venedor, distribuïdor
+disk|n|disc
+northern|a|del nord
+chemical|a|químic
+somehow|r|d'alguna manera
+hill|n|turó
+sky|n|cel
+fruit|n|fruita
+fellow|n|company
+guard|n|guàrdia
+vision|n|visió
+impose|v|imposar
+reserve|v|reservar
+chart|n|gràfic
+surely|r|segurament
+thin|a|prim
+minimum|n|mínim
+variation|n|variació
+formal|a|formal
+frequently|r|sovint
+verb|n|verb
+acquisition|n|adquisició
+retire|v|jubilar-se
+recover|v|recuperar-se
+seed|n|llavor
+tip|n|consell, propina, punta
+instruction|n|instrucció
+mission|n|missió
+absence|n|absència
+fat|a|gras
+east|n|est
+derive|v|derivar
+ordinary|a|normal, corrent
+critic|n|crític
+helpful|a|útil
+gene|n|gen
+anywhere|r|enlloc, a qualsevol lloc
+lean|v|recolzar-se, inclinar-se
+glance|n|ullada
+ideal|a|ideal
+neighborhood|n|barri
+smell|n|olor
+silence|n|silenci
+disappear|v|desaparèixer
+lip|n|llavi
+twelve|n|dotze
+cat|n|gat
+passenger|n|passatger
+compete|v|competir
+representation|n|representació
+rush|v|anar de pressa
+shut|v|tancar
+disorder|n|trastorn, desordre
+nod|v|fer que sí amb el cap
+maximum|n|màxim
+complaint|n|queixa
+careful|a|curós, prudent
+column|n|columna
+religion|n|religió
+legislation|n|legislació
+employer|n|empresari, patró
+widely|r|àmpliament
+protest|n|protesta
+ancient|a|antic
+illustrate|v|il·lustrar
+faith|n|fe
+countryside|n|camp (zona rural)
+observation|n|observació
+command|n|ordre, comandament
+reject|v|rebutjar
+imply|v|implicar, insinuar
+ban|v|prohibir
+implement|v|aplicar, implementar
+approximately|r|aproximadament
+qualify|v|classificar-se, tenir dret
+somewhat|r|una mica, una mica bastant
+regional|a|regional
+assumption|n|suposició
+temporary|a|temporal
+attractive|a|atractiu
+plate|n|plat, placa
+sad|a|trist
+frequency|n|freqüència
+weak|a|feble
+slip|v|relliscar
+victory|n|victòria
+circle|n|cercle
+academic|a|acadèmic
+joke|n|acudit, broma
+county|n|comtat
+hat|n|barret
+steal|v|robar
+dozen|n|dotzena
+nineteen|n|dinou
+kick|v|donar una puntada de peu
+unable|a|incapaç
+settlement|n|acord, assentament
+accommodation|n|allotjament
+symptom|n|símptoma
+reporter|n|periodista, reporter
+household|n|llar
+tennis|n|tennis
+merely|r|simplement, només
+emotion|n|emoció
+tall|a|alt
+sick|a|malalt
+calculate|v|calcular
+scientific|a|científic
+accuse|v|acusar
+criminal|n|delinqüent
+estate|n|finca, patrimoni
+unlike|p|a diferència de
+underlie|v|ser a la base de
+interpretation|n|interpretació
+corporation|n|corporació, empresa
+criteria|n|criteris
+appoint|v|nomenar
+enemy|n|enemic
+beside|p|al costat de
+firstly|r|en primer lloc
+assistant|n|ajudant, assistent
+sweet|a|dolç
+competitive|a|competitiu
+consistent|a|coherent, constant
+closely|r|de prop, estretament
+equally|r|igualment
+advise|v|aconsellar
+liberal|a|liberal
+meanwhile|r|mentrestant
+impression|n|impressió
+existence|n|existència
+exhibition|n|exposició
+accompany|v|acompanyar
+output|n|producció, sortida
+salary|n|sou
+attach|v|adjuntar, enganxar
+acknowledge|v|reconèixer
+snow|n|neu
+properly|r|bé, correctament
+breast|n|pit
+prime|a|principal
+ill|a|malalt
+reward|n|recompensa
+bother|v|molestar, preocupar-se
+gray|a|gris
+childhood|n|infantesa
+expose|v|exposar
+everywhere|r|a tot arreu
+intention|n|intenció
+discipline|n|disciplina
+medicine|n|medicina, medicament
+input|n|aportació, entrada
+differ|v|diferir
+politician|n|polític
+wage|n|sou, salari
+implication|n|implicació, conseqüència
+substantial|a|considerable
+adviser|n|assessor
+permanent|a|permanent
+infant|n|nadó
+rare|a|rar, poc freqüent
+angry|a|enfadat
+remark|n|comentari
+alive|a|viu
+injury|n|lesió, ferida
+pocket|n|butxaca
+knock|v|trucar (a la porta), copejar
+producer|n|productor
+currency|n|moneda, divisa
+manufacturer|n|fabricant
+king|n|rei
+obligation|n|obligació
+initiative|n|iniciativa
+talent|n|talent
+breakfast|n|esmorzar
+resolution|n|resolució
+emotional|a|emocional
+enhance|v|millorar, potenciar
+core|n|nucli
+framework|n|marc
+phrase|n|frase, expressió
+gap|n|buit, diferència
+southern|a|del sud
+storm|n|tempesta
+undertake|v|emprendre
+distinguish|v|distingir
+priority|n|prioritat
+draft|n|esborrany
+acid|n|àcid
+democracy|n|democràcia
+pursue|v|perseguir, dedicar-se a
+urge|v|instar, demanar amb insistència
+pilot|n|pilot
+shirt|n|camisa
+coat|n|abric
+lake|n|llac
+habit|n|hàbit, costum
+emphasize|v|emfasitzar, subratllar
+neck|n|coll
+immediate|a|immediat
+yellow|a|groc
+sir|n|senyor
+communicate|v|comunicar-se
+breathe|v|respirar
+vast|a|enorme, vast
+origin|n|origen
+stable|a|estable
+enormous|a|enorme
+negotiation|n|negociació
+resolve|v|resoldre
+terrorist|n|terrorista
+bloody|a|maleït, sagnant
+retain|v|retenir, conservar
+bone|n|os
+mathematics|n|matemàtiques
+supplier|n|proveïdor
+milk|n|llet
+forty|n|quaranta
+panel|n|panell, tribunal
+passage|n|passatge, fragment
+fundamental|a|fonamental
+pupil|n|alumne
+publication|n|publicació
+winner|n|guanyador
+disadvantage|n|desavantatge
+gentleman|n|senyor, cavaller
+elsewhere|r|en un altre lloc
+examination|n|examen
+soul|n|ànima
+forth|r|endavant
+urban|a|urbà
+contemporary|a|contemporani
+incident|n|incident
+integrate|v|integrar
+swing|v|gronxar-se, balancejar
+ratio|n|proporció, ràtio
+borrow|v|demanar prestat
+sufficient|a|suficient
+motion|n|moviment, moció
+exam|n|examen
+boss|n|cap, jefe
+governor|n|governador
+effectively|r|eficaçment
+diet|n|dieta
+install|v|instal·lar
+premise|n|premissa, local
+abroad|r|a l'estranger
+hence|r|per tant
+metal|n|metall
+convention|n|convenció, congrés
+layer|n|capa
+typically|r|normalment
+grateful|a|agraït
+crash|n|accident, xoc
+incorporate|v|incorporar
+formation|n|formació
+classic|a|clàssic
+fifteen|n|quinze
+aircraft|n|avió, aeronau
+sharp|a|esmolat, agut
+highlight|v|destacar
+climate|n|clima
+disappoint|v|decebre
+defeat|v|derrotar
+retirement|n|jubilació
+graph|n|gràfic
+defend|v|defensar
+truly|r|de veritat
+self|n|un mateix, jo
+clinical|a|clínic
+nearby|a|proper, a prop
+distribute|v|distribuir
+reputation|n|reputació
+creation|n|creació
+essentially|r|essencialment
+exclude|v|excloure
+exhibit|v|exposar, mostrar
+specify|v|especificar
+extreme|a|extrem
+appointment|n|cita, nomenament
+slide|v|lliscar
+lucky|a|afortunat, amb sort
+brown|a|marró
+journalist|n|periodista
+occupy|v|ocupar
+soil|n|sòl, terra
+educational|a|educatiu
+upper|a|superior
+correspond|v|correspondre
+sudden|a|sobtat
+tooth|n|dent
+freeze|v|congelar, glaçar
+plastic|n|plàstic
+peer|n|igual, company
+exception|n|excepció
+bet|v|apostar
+excuse|n|excusa
+plain|a|senzill, clar
+crop|n|collita
+rural|a|rural
+equivalent|a|equivalent
+dish|n|plat
+complicate|v|complicar
+meat|n|carn
+collapse|v|esfondrar-se
+luck|n|sort
+enterprise|n|empresa
+update|v|actualitzar
+restrict|v|restringir
+subsequent|a|posterior
+perfectly|r|perfectament
+originally|r|originalment
+invitation|n|invitació
+afterward|r|després
+encounter|v|trobar-se amb
+proud|a|orgullós
+chip|n|xip, patata fregida
+analyst|n|analista
+valuable|a|valuós
+bike|n|bici
+retail|n|venda al detall
+calm|a|tranquil
+unusual|a|poc habitual
+criticism|n|crítica
+personally|r|personalment
+beauty|n|bellesa
+plot|n|trama, parcel·la
+preserve|v|conservar
+regime|n|règim
+emergency|n|emergència
+comfort|n|comoditat, consol
+deserve|v|merèixer
+repair|v|reparar
+severe|a|greu, sever
+recognition|n|reconeixement
+secondary|a|secundari
+proof|n|prova
+capable|a|capaç
+outline|n|esquema, contorn
+depression|n|depressió
+evaluate|v|avaluar
+pension|n|pensió
+external|a|extern
+cope|v|fer front, sortir-se'n
+emphasis|n|èmfasi
+restriction|n|restricció
+partly|r|en part
+aside|r|a part, a un costat
+massive|a|enorme
+intellectual|a|intel·lectual
+minority|n|minoria
+revolution|n|revolució
+submit|v|presentar, lliurar
+prospect|n|perspectiva
+equation|n|equació
+unemployment|n|atur
+dynamic|a|dinàmic
+intervention|n|intervenció
+delight|n|alegria, delit
+mom|n|mama
+smart|a|llest, intel·ligent
+classroom|n|aula
+illness|n|malaltia
+anymore|r|ja no
+numerous|a|nombrós
+abandon|v|abandonar
+confuse|v|confondre
+wheel|n|roda
+trace|n|rastre
+crucial|a|crucial
+split|v|dividir, partir
+efficient|a|eficient
+dominate|v|dominar
+database|n|base de dades
+zoo|n|zoo
+drama|n|drama
+isolate|v|aïllar
+nose|n|nas
+port|n|port
+spell|v|lletrejar
+rapidly|r|ràpidament
+dispute|n|disputa
+landscape|n|paisatge
+inch|n|polzada
+ultimately|r|en última instància
+phenomenon|n|fenomen
+profile|n|perfil
+entertainment|n|entreteniment
+assistance|n|ajuda, assistència
+boundary|n|límit, frontera
+gender|n|gènere
+dramatic|a|espectacular, dramàtic
+educate|v|educar
+edition|n|edició
+wing|n|ala
+achievement|n|assoliment, èxit
+similarly|r|de la mateixa manera
+specialist|n|especialista
+formula|n|fórmula
+innovation|n|innovació
+festival|n|festival
+coverage|n|cobertura
+gate|n|porta, reixa
+pitch|n|camp, to (música)
+unknown|a|desconegut
+turnover|n|facturació
+slight|a|lleuger
+distinction|n|distinció
+roof|n|teulada
+scream|v|cridar, xisclar
+convert|v|convertir
+minor|a|menor
+negotiate|v|negociar
+pollution|n|contaminació
+era|n|era
+dividend|n|dividend
+episode|n|episodi
+volunteer|n|voluntari
+infection|n|infecció
+preparation|n|preparació
+arrival|n|arribada
+silver|n|plata
+electricity|n|electricitat
+unlikely|a|improbable
+sink|v|enfonsar-se
+grand|a|gran, grandiós
+web|n|web, teranyina
+bicycle|n|bicicleta
+upset|a|disgustat
+transition|n|transició
+forecast|n|previsió
+eliminate|v|eliminar
+republican|a|republicà
+agenda|n|ordre del dia
+prize|n|premi
+wire|n|cable, filferro
+crack|n|esquerda
+deeply|r|profundament
+cable|n|cable
+pub|n|pub, bar
+apparent|a|aparent, evident
+zone|n|zona
+fault|n|culpa, defecte
+characterize|v|caracteritzar
+fiscal|a|fiscal
+everyday|a|quotidià
+honest|a|honest
+supporter|n|seguidor, partidari
+inspire|v|inspirar
+whisper|v|xiuxiuejar
+hunt|v|caçar
+welfare|n|benestar
+toy|n|joguina
+cloud|n|núvol
+perceive|v|percebre
+constraint|n|limitació
+behalf|n|en nom de
+ease|n|facilitat
+solid|a|sòlid
+prisoner|n|pres
+expansion|n|expansió
+agricultural|a|agrícola
+virtually|r|pràcticament
+album|n|àlbum
+knee|n|genoll
+bend|v|doblegar, ajupir-se
+exposure|n|exposició
+alter|v|alterar, modificar
+pour|v|abocar, ploure a bots i barrals
+digital|a|digital
+satisfaction|n|satisfacció
+tension|n|tensió
+wet|a|moll, mullat
+perception|n|percepció
+dimension|n|dimensió
+beer|n|cervesa
+tight|a|estret, ajustat
+restore|v|restaurar
+sweep|v|escombrar
+interpret|v|interpretar
+anger|n|ràbia, ira
+crew|n|tripulació, equip
+assist|v|ajudar
+railway|n|ferrocarril
+essay|n|redacció, assaig
+assure|v|assegurar
+deposit|n|dipòsit, paga i senyal
+string|n|corda
+shower|n|dutxa
+elderly|a|gran, d'edat
+extensive|a|extens, ampli
+truck|n|camió
+uniform|n|uniforme
+strategic|a|estratègic
+mood|n|humor, estat d'ànim
+detect|v|detectar
+shadow|n|ombra
+beneath|p|sota
+territory|n|territori
+mode|n|mode
+domain|n|àmbit, domini
+trail|n|sender, rastre
+sensitive|a|sensible
+nervous|a|nerviós
+sail|v|navegar
+parallel|a|paral·lel
+hero|n|heroi
+competitor|n|competidor
+initially|r|inicialment
+transform|v|transformar
+stream|n|rierol, corrent
+breed|n|raça
+vital|a|vital
+attribute|n|atribut
+awful|a|horrible
+devote|v|dedicar
+stem|v|provenir de
+height|n|alçada
+apologize|v|demanar perdó
+owe|v|deure
+mum|n|mama
+alright|a|bé, d'acord
+hey|i|ei
+genetic|a|genètic
+attorney|n|advocat
+persuade|v|convèncer
+vice|n|vici
+recruit|v|reclutar, contractar
+steady|a|estable, constant
+heavily|r|molt, intensament
+entrance|n|entrada
+furniture|n|mobles
+strain|n|tensió, pressió
+random|a|aleatori
+justify|v|justificar
+rarely|r|rarament
+measurement|n|mesura
+meter|n|metre, comptador
+pace|n|ritme
+western|a|occidental
+constitute|v|constituir
+spare|a|de recanvi, lliure
+designer|n|dissenyador
+mature|a|madur
+evil|a|malvat
+guilty|a|culpable
+curve|n|corba
+jacket|n|jaqueta
+false|a|fals
+demonstration|n|manifestació, demostració
+wound|n|ferida
+frighten|v|espantar
+muscle|n|múscul
+scare|v|espantar
+grass|n|herba, gespa
+substance|n|substància
+pink|a|rosa
+symbol|n|símbol
+foundation|n|fundació, fonament
+tank|n|dipòsit, tanc
+cite|v|citar
+extension|n|ampliació, extensió
+disaster|n|desastre
+sigh|v|sospirar
+routine|n|rutina
+cake|n|pastís
+efficiency|n|eficiència
+membership|n|afiliació, condició de soci
+smooth|a|suau, llis
+portion|n|porció, part
+mirror|n|mirall
+tune|n|melodia
+withdraw|v|retirar
+resort|n|complex turístic, recurs
+resistance|n|resistència
+giant|a|gegant
+bid|n|oferta, intent
+boot|n|bota
+naturally|r|naturalment
+summary|n|resum
+radical|a|radical
+van|n|furgoneta
+mutual|a|mutu
+entitle|v|donar dret
+fascinate|v|fascinar
+god|n|déu
+diary|n|diari personal, agenda
+singer|n|cantant
+broadcast|v|emetre
+apartment|n|pis, apartament
+platform|n|plataforma, andana
+whenever|c|sempre que
+conventional|a|convencional
+independence|n|independència
+loose|a|fluix, solt
+reverse|v|invertir, fer marxa enrere
+illustration|n|il·lustració
+loud|a|fort (so)
+quantity|n|quantitat
+poem|n|poema
+damn|i|merda, maleït
+pose|v|plantejar, posar
+depth|n|profunditat
+significance|n|importància
+planet|n|planeta
+iron|n|ferro, planxa
+gradually|r|a poc a poc
+approval|n|aprovació
+evaluation|n|avaluació
+wealth|n|riquesa
+visual|a|visual
+consult|v|consultar
+sponsor|n|patrocinador
+badly|r|malament
+trap|n|trampa, parany
+stupid|a|estúpid
+adjust|v|ajustar
+log|n|registre, tronc
+crazy|a|boig
+dirty|a|brut
+zero|n|zero
+hesitate|v|dubtar, vacil·lar
+gaze|v|mirar fixament
+creative|a|creatiu
+button|n|botó
+extraordinary|a|extraordinari
+establishment|n|establiment
+constantly|r|constantment
+alcohol|n|alcohol
+throat|n|gola
+probability|n|probabilitat
+vegetable|n|verdura, hortalissa
+outstanding|a|excepcional, pendent
+remarkable|a|notable, extraordinari
+dependent|a|dependent
+baseball|n|beisbol
+steel|n|acer
+strip|n|tira
+sustain|v|mantenir, sostenir
+ally|n|aliat
+ethnic|a|ètnic
+pleasant|a|agradable
+exceed|v|superar, excedir
+sugar|n|sucre
+historian|n|historiador
+brilliant|a|brillant, genial
+involvement|n|participació
+edit|v|editar
+philosophy|n|filosofia
+jeans|n|texans
+hypothesis|n|hipòtesi
+bread|n|pa
+drag|v|arrossegar
+inner|a|interior
+statistic|n|estadística
+liability|n|responsabilitat legal, passiu
+anticipate|v|preveure
+league|n|lliga
+seal|v|segellar
+flood|n|inundació
+grab|v|agafar, arrabassar
+compensation|n|compensació, indemnització
+compound|n|compost
+segment|n|segment
+occasionally|r|de tant en tant
+spin|v|girar
+desert|n|desert
+operator|n|operador
+tower|n|torre
+newly|r|recentment
+paragraph|n|paràgraf
+advocate|v|defensar, advocar per
+bath|n|bany, banyera
+eleven|n|onze
+blind|a|cec
+confident|a|segur de si mateix
+overcome|v|superar
+regularly|r|regularment
+parameter|n|paràmetre
+briefly|r|breument
+click|v|clicar
+pure|a|pur
+counsel|n|consell, advocat
+disturb|v|molestar
+silent|a|silenciós
+bathroom|n|lavabo, bany
+burden|n|càrrega
+behave|v|comportar-se
+tap|n|aixeta, copet
+valley|n|vall
+alarm|n|alarma
+fantastic|a|fantàstic
+preference|n|preferència
+discovery|n|descobriment
+dare|v|atrevir-se
+skirt|n|faldilla
+eastern|a|oriental
+cigarette|n|cigarret
+poverty|n|pobresa
+registration|n|inscripció, matrícula
+offense|n|ofensa, delicte
+cousin|n|cosí
+criticize|v|criticar
+bowl|n|bol
+clause|n|clàusula, oració
+impress|v|impressionar
+jury|n|jurat
+venture|n|empresa, aventura
+virus|n|virus
+anxiety|n|ansietat
+wrap|v|embolicar
+illegal|a|il·legal
+eighteen|n|divuit
+basketball|n|bàsquet
+harm|n|dany, mal
+overseas|r|a l'estranger
+survival|n|supervivència
+teenager|n|adolescent
+specialize|v|especialitzar-se
+moderate|a|moderat
+limitation|n|limitació
+modify|v|modificar
+accurate|a|precís, exacte
+chest|n|pit
+angle|n|angle
+comprehensive|a|complet, global
+rival|n|rival
+universal|a|universal
+adequate|a|adequat, suficient
+tube|n|tub
+expenditure|n|despesa
+tourism|n|turisme
+mount|v|muntar, augmentar
+contrary|a|contrari
+recovery|n|recuperació
+margin|n|marge
+mate|n|company, amic
+admire|v|admirar
+gesture|n|gest
+stair|n|esglaó, escales
+charm|n|encant
+musician|n|músic
+rapid|a|ràpid
+slave|n|esclau
+amendment|n|esmena
+format|n|format
+incentive|n|incentiu
+consultant|n|consultor, assessor
+deficit|n|dèficit
+mortgage|n|hipoteca
+abstract|a|abstracte
+dig|v|cavar
+literary|a|literari
+experimental|a|experimental
+architecture|n|arquitectura
+possess|v|posseir
+opponent|n|adversari
+keen|a|entusiasta, amb ganes
+evolution|n|evolució
+versus|p|contra
+burst|v|rebentar, esclatar
+lend|v|deixar, prestar
+custom|n|costum
+senator|n|senador
+translate|v|traduir
+leisure|n|lleure
+cough|v|tossir
+distinct|a|diferent, clar
+rough|a|aspre, aproximat
+surgery|n|cirurgia, operació
+buyer|n|comprador
+pen|n|bolígraf
+quietly|r|en silenci, tranquil·lament
+shortly|r|aviat, d'aquí a poc
+laboratory|n|laboratori
+sixty|n|seixanta
+capability|n|capacitat
+province|n|província
+twin|n|bessó
+chicken|n|pollastre
+mess|n|desordre, embolic
+adapt|v|adaptar
+scholar|n|erudit, estudiós
+bye|i|adéu
+mad|a|boig, enfadat
+precisely|r|precisament
+therapy|n|teràpia
+frequent|a|freqüent
+wealthy|a|ric
+journal|n|revista (científica), diari
+composition|n|composició
+linguistic|a|lingüístic
+organizational|a|organitzatiu
+tissue|n|teixit, mocador de paper
+stroke|n|ictus, cop
+flash|n|flaix, llampec
+equity|n|capital, equitat
+champion|n|campió
+sand|n|sorra
+jazz|n|jazz
+promotion|n|ascens, promoció
+charity|n|organització benèfica
+bury|v|enterrar
+tendency|n|tendència
+trousers|n|pantalons
+worldwide|a|mundial
+barrier|n|barrera
+cream|n|crema, nata
+rid|v|desfer-se de
+induce|v|induir
+brush|n|raspall, pinzell
+dialog|n|diàleg
+publisher|n|editorial
+consequently|r|per consegüent
+democratic|a|democràtic
+hurry|v|afanyar-se
+exact|a|exacte
+govern|v|governar
+creature|n|criatura
+whilst|c|mentre
+privilege|n|privilegi
+dismiss|v|acomiadar, descartar
+cap|n|gorra, tap
+participation|n|participació
+visible|a|visible
+twist|v|torçar, girar
+narrative|n|narració
+classical|a|clàssic
+assign|v|assignar
+regret|v|lamentar, penedir-se
+certificate|n|certificat
+motor|n|motor
+impressive|a|impressionant
+prompt|v|provocar, incitar
+ruin|v|arruïnar, espatllar
+density|n|densitat
+resist|v|resistir
+rescue|v|rescatar
+coal|n|carbó
+implementation|n|aplicació, implementació
+lecture|n|classe magistral, conferència
+awareness|n|consciència
+maintenance|n|manteniment
+seminar|n|seminari
+inflation|n|inflació
+greatly|r|molt
+successfully|r|amb èxit
+psychological|a|psicològic
+institutional|a|institucional
+dust|n|pols
+cancel|v|cancel·lar
+functional|a|funcional
+scope|n|abast
+species|n|espècie
+float|v|surar
+cognitive|a|cognitiu
+translation|n|traducció
+pencil|n|llapis
+absolute|a|absolut
+passion|n|passió
+airline|n|companyia aèria
+motivate|v|motivar
+interval|n|interval
+module|n|mòdul
+fold|v|plegar, doblegar
+theoretical|a|teòric
+react|v|reaccionar
+wooden|a|de fusta
+poet|n|poeta
+counter|n|taulell, comptador
+insight|n|comprensió, idea clara
+partnership|n|associació, col·laboració
+stain|n|taca
+sake|n|per (el bé de)
+automatically|r|automàticament
+penalty|n|penalització, penal
+rail|n|rail, barana
+salt|n|sal
+contest|n|concurs
+violent|a|violent
+bin|n|paperera, cubell
+aggressive|a|agressiu
+pale|a|pàl·lid
+opera|n|òpera
+undergo|v|patir, sotmetre's a
+embrace|v|abraçar
+pile|n|pila, munt
+divorce|n|divorci
+march|v|marxar, desfilar
+acceptable|a|acceptable
+literally|r|literalment
+spokesman|n|portaveu
+permission|n|permís
+allege|v|al·legar, afirmar
+grammar|n|gramàtica
+regulate|v|regular
+cluster|n|grup, conjunt
+compromise|n|acord, compromís
+historic|a|històric
+diversity|n|diversitat
+immigrant|n|immigrant
+gallery|n|galeria
+dedicate|v|dedicar
+pretend|v|fer veure, fingir
+tackle|v|abordar, fer front a
+castle|n|castell
+golf|n|golf
+celebration|n|celebració
+embarrass|v|avergonyir
+personnel|n|personal
+boost|v|impulsar
+roughly|r|aproximadament
+pig|n|porc
+extract|v|extreure
+injure|v|ferir, lesionar
+fulfill|v|complir
+eighty|n|vuitanta
+mixture|n|barreja
+announcement|n|anunci
+biological|a|biològic
+praise|v|elogiar
+disagree|v|no estar d'acord
+electric|a|elèctric
+excess|n|excés
+depress|v|deprimir
+compose|v|compondre
+fancy|v|tenir ganes de, venir de gust
+continuous|a|continu
+complexity|n|complexitat
+friendship|n|amistat
+stability|n|estabilitat
+spite|n|malgrat (in spite of)
+accomplish|v|aconseguir
+comprise|v|comprendre, constar de
+holder|n|titular, suport
+inquiry|n|investigació, consulta
+weakness|n|debilitat
+tail|n|cua
+noun|n|nom (gramàtica)
+supermarket|n|supermercat
+civilian|n|civil
+weigh|v|pesar
+racial|a|racial
+tale|n|conte
+evolve|v|evolucionar
+poetry|n|poesia
+fortune|n|fortuna
+potentially|r|potencialment
+mere|a|simple, mer
+gently|r|suaument
+server|n|servidor
+vocabulary|n|vocabulari
+sanction|n|sanció
+guitar|n|guitarra
+convenient|a|pràctic, convenient
+profession|n|professió
+pump|n|bomba
+chamber|n|cambra
+veteran|n|veterà
+shine|v|brillar
+championship|n|campionat
+joy|n|alegria
+prescribe|v|receptar
+stake|n|interès, participació
+gear|n|marxa, equip
+remote|a|remot, a distància
+entertain|v|entretenir
+reliable|a|fiable
+strengthen|v|enfortir
+orange|a|taronja
+amongst|p|entre
+rat|n|rata
+cheek|n|galta
+jail|n|presó
+forever|r|per sempre
+imagination|n|imaginació
+consumption|n|consum
+bias|n|biaix
+possession|n|possessió
+chat|v|xerrar
+servant|n|criat, servent
+dose|n|dosi
+dramatically|r|espectacularment
+audit|n|auditoria
+carbon|n|carboni
+headquarter|n|seu central
+curious|a|curiós
+structural|a|estructural
+sophisticate|v|sofisticar
+neglect|v|descuidar
+compute|v|calcular
+missile|n|míssil
+terrorism|n|terrorisme
+rear|a|posterior, del darrere
+ski|v|esquiar
+pot|n|olla, test
+sixteen|n|setze
+revise|v|revisar, repassar
+integration|n|integració
+grin|v|somriure d'orella a orella
+snap|v|trencar-se, fer un clic
+stimulate|v|estimular
+adjustment|n|ajust
+moon|n|lluna
+workshop|n|taller
+adolescent|n|adolescent
+printer|n|impressora
+boom|n|auge
+situate|v|situar
+scan|v|escanejar, repassar
+cheese|n|formatge
+pride|n|orgull
+shell|n|closca, petxina
+grandmother|n|àvia
+resign|v|dimitir
+supplement|n|suplement
+bunch|n|ram, grapat
+clothing|n|roba
+ceremony|n|cerimònia
+barely|r|amb prou feines
+correlation|n|correlació
+firmly|r|fermament
+pipe|n|tub, canonada
+administrative|a|administratiu
+maker|n|fabricant
+democrat|n|demòcrata
+hopefully|r|tant de bo, amb sort
+trigger|v|desencadenar
+stomach|n|estómac
+destruction|n|destrucció
+pregnant|a|embarassada
+craft|n|ofici, artesania
+intense|a|intens
+shelf|n|prestatge
+logic|n|lògica
+confront|v|enfrontar-se a
+indication|n|indici, indicació
+occupation|n|ocupació, professió
+subsequently|r|posteriorment
+satellite|n|satèl·lit
+curriculum|n|pla d'estudis
+happiness|n|felicitat
+headline|n|titular
+presumably|r|presumiblement
+magic|n|màgia
+productivity|n|productivitat
+interior|n|interior
+menu|n|menú
+mystery|n|misteri
+greet|v|saludar
+humor|n|humor
+concrete|n|formigó
+membrane|n|membrana
+flag|n|bandera
+chocolate|n|xocolata
+premium|n|prima, recàrrec
+disclosure|n|divulgació, revelació
+shelter|n|refugi
+guideline|n|pauta, directriu
+ninety|n|noranta
+cow|n|vaca
+merger|n|fusió
+ownership|n|propietat
+bless|v|beneir
+summarize|v|resumir
+knife|n|ganivet
+grip|n|agafada, adherència
+utility|n|servei públic, utilitat
+applicable|a|aplicable
+trick|n|truc
+wise|a|savi
+traveler|n|viatger
+underground|a|subterrani
+infrastructure|n|infraestructura
+motivation|n|motivació
+reception|n|recepció
+tremendous|a|enorme, tremend
+silly|a|ximple
+pray|v|resar
+attachment|n|adjunt, afecte
+founder|n|fundador
+strict|a|estricte
+prominent|a|destacat
+cooperation|n|cooperació
+script|n|guió
+organic|a|ecològic, orgànic
+stimulus|n|estímul
+reckon|v|creure, calcular
+uncle|n|oncle
+surprisingly|r|sorprenentment
+absorb|v|absorbir
+delegate|n|delegat
+broker|n|agent, intermediari
+regardless|r|igualment, sense tenir en compte
+coin|n|moneda
+attraction|n|atracció
+athlete|n|atleta
+darkness|n|foscor
+seventy|n|setanta
+bite|v|mossegar
+harbor|n|port
+discourse|n|discurs
+stir|v|remenar
+lifestyle|n|estil de vida
+filter|n|filtre
+romantic|a|romàntic
+entity|n|entitat
+determination|n|determinació
+consent|n|consentiment
+tender|a|tendre
+widespread|a|estès, generalitzat
+tongue|n|llengua
+transportation|n|transport
+reasonably|r|raonablement
+facilitate|v|facilitar
+vessel|n|vaixell, recipient
+assembly|n|assemblea, muntatge
+piano|n|piano
+envelope|n|sobre
+slope|n|pendent
+golden|a|daurat
+incredible|a|increïble
+emission|n|emissió
+catalog|n|catàleg
+upward|r|cap amunt
+belt|n|cinturó
+dominant|a|dominant
+attendance|n|assistència
+superior|a|superior
+storage|n|emmagatzematge
+pregnancy|n|embaràs
+vacation|n|vacances
+invent|v|inventar
+transformation|n|transformació
+controversial|a|polèmic
+diagnosis|n|diagnòstic
+horrible|a|horrible
+potato|n|patata
+provider|n|proveïdor
+ocean|n|oceà
+lover|n|amant
+recession|n|recessió
+uncertainty|n|incertesa
+fiction|n|ficció
+hint|n|pista, indirecta
+nowhere|r|enlloc
+liquid|n|líquid
+stranger|n|desconegut
+overwhelm|v|aclaparar
+anxious|a|ansiós, neguitós
+assault|n|agressió, atac
+sharply|r|bruscament
+fool|n|ximple, beneit
+rally|n|concentració, míting
+leap|v|saltar
+upstairs|r|al pis de dalt
+exploit|v|explotar, aprofitar
+adventure|n|aventura
+carpet|n|catifa, moqueta
+echo|n|eco
+shade|n|ombra
+portrait|n|retrat
+hook|n|ganxo
+reflection|n|reflex, reflexió
+residential|a|residencial
+duration|n|durada
+qualification|n|titulació
+nerve|n|nervi
+leather|n|cuir
+exhaust|v|esgotar
+fragment|n|fragment
+considerably|r|considerablement
+wander|v|passejar sense rumb
+distant|a|llunyà
+unite|v|unir
+bell|n|campana, timbre
+grain|n|gra
+monthly|a|mensual
+altogether|r|del tot, en total
+maternal|a|matern
+precede|v|precedir
+departure|n|sortida
+ultimate|a|final, definitiu
+outlet|n|botiga, endoll, sortida
+differently|r|de manera diferent
+shrug|v|arronsar les espatlles
+universe|n|univers
+weekly|a|setmanal
+empire|n|imperi
+classify|v|classificar
+priest|n|capellà
+commonly|r|habitualment
+royal|a|reial
+economist|n|economista
+fence|n|tanca
+luxury|n|luxe
+correspondence|n|correspondència
+comedy|n|comèdia
+website|n|web, lloc web
+fourteen|n|catorze
+confusion|n|confusió
+statistical|a|estadístic
+controversy|n|polèmica
+curtain|n|cortina
+consume|v|consumir
+stamp|n|segell
+exit|n|sortida
+lifetime|n|tota una vida
+flexible|a|flexible
+commander|n|comandant
+innocent|a|innocent
+tent|n|tenda de campanya
+shore|n|riba, costa
+voluntary|a|voluntari
+swear|v|jurar, dir paraulotes
+render|v|fer, deixar (en un estat)
+genuine|a|autèntic, sincer
+execute|v|executar
+panic|n|pànic
+sheep|n|ovella
+drunk|a|borratxo
+regulatory|a|regulador
+indicator|n|indicador
+mayor|n|alcalde
+gentle|a|suau, amable
+tobacco|n|tabac
+lease|n|contracte de lloguer
+technological|a|tecnològic
+precise|a|precís
+raw|a|cru
+wherever|r|on sigui que
+architect|n|arquitecte
+refugee|n|refugiat
+shame|n|vergonya, llàstima
+identification|n|identificació
+listener|n|oient
+sacrifice|n|sacrifici
+weird|a|estrany, rar
+substitute|n|substitut
+rice|n|arròs
+spiritual|a|espiritual
+aunt|n|tia
+composer|n|compositor
+excitement|n|emoció, entusiasme
+observer|n|observador
+admission|n|admissió, entrada
+constitutional|a|constitucional
+beam|n|biga, raig
+fade|v|esvair-se, destenyir-se
+wipe|v|eixugar, netejar
+defendant|n|acusat
+chase|v|perseguir
+scatter|v|escampar
+fluid|n|fluid
+carrier|n|transportista, portador
+slice|n|llesca, tall
+overlook|v|passar per alt
+evident|a|evident
+feedback|n|comentaris, retroalimentació
+aggregate|a|total, global
+puzzle|n|trencaclosques
+diverse|a|divers
+combat|n|combat
+circuit|n|circuit
+guidance|n|orientació
+horror|n|horror
+shed|n|cobert, barraca
+bargain|n|ganga
+authorize|v|autoritzar
+testimony|n|testimoni, declaració
+desperate|a|desesperat
+cottage|n|caseta de camp
+inspector|n|inspector
+alliance|n|aliança
+prayer|n|oració
+thereby|r|així, d'aquesta manera
+interface|n|interfície
+boyfriend|n|xicot, nòvio
+inspection|n|inspecció
+ceiling|n|sostre
+replacement|n|substitució, recanvi
+relieve|v|alleujar
+junior|a|júnior, subaltern
+brick|n|maó
+bay|n|badia
+distress|n|angoixa
+forgive|v|perdonar
+heaven|n|cel, paradís
+alongside|p|al costat de
+parliament|n|parlament
+asleep|a|adormit
+prediction|n|predicció
+scenario|n|escenari, situació
+steam|n|vapor
+flee|v|fugir
+campus|n|campus
+activate|v|activar
+grave|n|tomba
+conscious|a|conscient
+terror|n|terror
+elite|n|elit
+compel|v|obligar
+correspondent|n|corresponsal
+conviction|n|convicció, condemna
+suspend|v|suspendre
+agriculture|n|agricultura
+identical|a|idèntic
+gross|a|brut, fastigós
+rabbit|n|conill
+particle|n|partícula
+specially|r|especialment
+organ|n|òrgan
+calculation|n|càlcul
+summit|n|cimera, cim
+mask|n|màscara, mascareta
+coalition|n|coalició
+ongoing|a|en curs
+clever|a|llest, enginyós
+girlfriend|n|xicota, nòvia
+cure|n|cura, remei
+seize|v|agafar, apoderar-se
+bow|v|fer una reverència
+activist|n|activista
+frustrate|v|frustrar
+captain|n|capità
+enthusiasm|n|entusiasme
+cattle|n|bestiar
+matrix|n|matriu
+annoy|v|molestar, emprenyar
+queue|n|cua
+treaty|n|tractat
+battery|n|bateria, pila
+editorial|n|editorial
+vowel|n|vocal
+intensity|n|intensitat
+steadily|r|de manera constant
+injection|n|injecció
+appreciation|n|reconeixement, valoració
+marker|n|retolador, marcador
+deputy|n|adjunt, diputat
+immigration|n|immigració
+modest|a|modest
+disable|v|desactivar, incapacitar
+rebel|n|rebel
+medieval|a|medieval
+pet|n|mascota
+accent|n|accent
+fiber|n|fibra
+punishment|n|càstig
+dump|v|llençar, abocar
+acceptance|n|acceptació
+drift|v|anar a la deriva
+celebrity|n|famós, celebritat
+mill|n|molí
+lexical|a|lèxic
+palace|n|palau
+toilet|n|vàter, lavabo
+faint|a|feble, tènue
+patch|n|pedaç, tros
+instant|a|instantani
+virtue|n|virtut
+destination|n|destinació
+decent|a|decent
+denote|v|indicar, denotar
+hardware|n|maquinari
+fate|n|destí
+collective|a|col·lectiu
+lane|n|carril, camí
+unexpected|a|inesperat
+occasional|a|ocasional
+vulnerable|a|vulnerable
+overnight|r|durant la nit, d'un dia per l'altre
+rumor|n|rumor
+hobby|n|afició
+drill|n|trepant, simulacre
+reinforce|v|reforçar
+automatic|a|automàtic
+actress|n|actriu
+bare|a|nu, descobert
+carve|v|tallar, esculpir
+publicity|n|publicitat
+quit|v|deixar, plegar
+drain|v|escórrer, buidar
+beneficial|a|beneficiós
+initiate|v|iniciar
+learner|n|aprenent, estudiant
+consensus|n|consens
+mortality|n|mortalitat
+manuscript|n|manuscrit
+physician|n|metge
+eligible|a|que reuneix els requisits
+withdrawal|n|retirada
+spectrum|n|espectre
+interrupt|v|interrompre
+convict|v|condemnar
+tense|a|tens
+electrical|a|elèctric
+bound|a|obligat, destinat
+correctly|r|correctament
+anniversary|n|aniversari (d'un fet)
+fitness|n|forma física
+resume|v|reprendre
+foster|v|fomentar, acollir
+colony|n|colònia
+behavioral|a|conductual
+pie|n|pastís (salat)
+oblige|v|obligar
+cheer|v|animar, aclamar
+sandwich|n|entrepà
+signature|n|signatura
+expertise|n|coneixements, experiència
+upgrade|v|millorar, actualitzar
+terminal|n|terminal
+investigator|n|investigador
+homework|n|deures
+intelligent|a|intel·ligent
+squeeze|v|esprémer, estrènyer
+communist|a|comunista
+proposition|n|proposta
+politically|r|políticament
+effectiveness|n|eficàcia
+allegation|n|acusació, al·legació
+comply|v|complir
+dine|v|sopar
+enclose|v|adjuntar, envoltar
+fortunately|r|afortunadament
+apple|n|poma
+subsidiary|n|filial
+confine|v|limitar, confinar
+hip|n|maluc
+molecule|n|molècula
+namely|r|és a dir, concretament
+cotton|n|cotó
+administer|v|administrar
+flame|n|flama
+dive|v|bussejar, capbussar-se
+valid|a|vàlid
